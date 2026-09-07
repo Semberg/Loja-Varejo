@@ -1,0 +1,59 @@
+@import 'tailwindcss';
+
+@import '@fontsource/bricolage-grotesque/500.css';
+@import '@fontsource/bricolage-grotesque/700.css';
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+@import '@fontsource/inter/600.css';
+@import '@fontsource/jetbrains-mono/400.css';
+@import '@fontsource/jetbrains-mono/500.css';
+
+/*
+  Tokens de cor da identidade NexCom IA (área interna).
+  A vitrine pública sobrescreve --mata em tempo de execução com a
+  cor principal cadastrada pela loja (ver src/lib/tema-vitrine.ts, item 5).
+*/
+:root {
+  --cor-tinta: #16241d;
+  --cor-tinta-2: #5a6b62;
+  --cor-mata: #14563f;
+  --cor-mata-claro: #1f7a59;
+  --cor-etiqueta: #f2b705;
+  --cor-papel: #f5f6f2;
+  --cor-superficie: #ffffff;
+  --cor-linha: #dde2da;
+  --cor-alerta: #b23a2e;
+  --cor-atencao: #c77a0a;
+  --cor-sucesso: #1f7a59;
+
+  --fonte-titulo: 'Bricolage Grotesque', system-ui, sans-serif;
+  --fonte-corpo: 'Inter', system-ui, sans-serif;
+  --fonte-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+@theme {
+  --color-tinta: var(--cor-tinta);
+  --color-tinta-2: var(--cor-tinta-2);
+  --color-mata: var(--cor-mata);
+  --color-mata-claro: var(--cor-mata-claro);
+  --color-etiqueta: var(--cor-etiqueta);
+  --color-papel: var(--cor-papel);
+  --color-superficie: var(--cor-superficie);
+  --color-linha: var(--cor-linha);
+  --color-alerta: var(--cor-alerta);
+  --color-atencao: var(--cor-atencao);
+  --color-sucesso: var(--cor-sucesso);
+
+  --font-titulo: var(--fonte-titulo);
+  --font-corpo: var(--fonte-corpo);
+  --font-mono: var(--fonte-mono);
+
+  --radius-campo: 6px;
+  --radius-cartao: 10px;
+}
+
+body {
+  background-color: var(--cor-papel);
+  color: var(--cor-tinta);
+  font-family: var(--fonte-corpo);
+}
