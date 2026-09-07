@@ -1,4 +1,5 @@
 import { createClient } from '@supabase/supabase-js'
+import type { Database } from '../types/database'
 
 const urlSupabase = import.meta.env.VITE_SUPABASE_URL
 const chaveAnonSupabase = import.meta.env.VITE_SUPABASE_ANON_KEY
@@ -9,4 +10,4 @@ if (!urlSupabase || !chaveAnonSupabase) {
   )
 }
 
-export const supabase = createClient(urlSupabase, chaveAnonSupabase)
+export const supabase = createClient<Database>(urlSupabase, chaveAnonSupabase)
